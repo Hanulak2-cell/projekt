@@ -1,0 +1,25 @@
+.product-card {
+  width: 200px;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+/* badge */
+.badge {
+  display: none;
+  position: absolute;
+  background: green;
+  color: white;
+  padding: 5px;
+}
+
+/* tlačidlo defaultne skryté */
+.btn {
+  opacity: 0;
+  transition: 0.3s;
+}
+
+/* zobrazí sa na hover */
+.product-card:hover .btn {
+  opacity: 1;
+}
